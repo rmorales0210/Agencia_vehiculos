@@ -1,6 +1,7 @@
 // Importar librerías
 const express = require("express");
 const cors = require("cors");
+const usuarioRoutes = require("./routes/usuarioRoutes");
 require("dotenv").config();
 
 // Crear aplicación
@@ -24,6 +25,7 @@ app.use("/api/auth", authRoutes);
 app.use("/api/clientes", clienteRoutes);
 app.use("/api/vehiculos", vehiculoRoutes);
 app.use("/api/ventas", ventaRoutes);
+app.use("/api/usuarios", usuarioRoutes);
 
 // Ruta principal
 app.get("/", (req, res) => {

@@ -1,7 +1,7 @@
 const conexion = require("../config/database");
 
 const obtenerVehiculos = (callback) => {
-    conexion.query("SELECT * FROM vehiculos", callback);
+    conexion.query("SELECT * FROM vehiculos ORDER BY id DESC", callback);
 };
 
 const crearVehiculo = (vehiculo, callback) => {

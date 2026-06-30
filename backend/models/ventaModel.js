@@ -18,7 +18,7 @@ const obtenerVentas = (callback) => {
     INNER JOIN clientes c ON v.clientes_id = c.id
     INNER JOIN vehiculos ve ON v.vehiculos_id = ve.id
     INNER JOIN usuarios u ON v.usuarios_id = u.id
-    ORDER BY v.fecha DESC
+    ORDER BY v.id DESC
   `;
 
   db.query(sql, callback);
